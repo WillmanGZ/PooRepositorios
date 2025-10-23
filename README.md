@@ -49,7 +49,7 @@ Cada opción se gestiona desde un menú en consola intuitivo.
 ## 🚀 Ejecución
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/tuusuario/GestionClientes.git
+   git clone https://github.com/WillmanGZ/PooRepositorios.git
    ```
 2. Abrir el proyecto en Visual Studio, VS Code o Rider.
 3. Compilar y ejecutar:
