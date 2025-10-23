@@ -53,7 +53,7 @@ Cada opción se gestiona desde un menú en consola intuitivo.
    ```
 2. Abrir el proyecto en Visual Studio, VS Code o Rider.
 3. Compilar y ejecutar:
-```bash
+   ```bash
    dotnet run
    ```
 
